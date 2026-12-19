@@ -1,2 +1,3 @@
 # sparkit.digital
-Redirects to https://sparkit.agency
+
+Opens https://sparkit.agency (redirect page on GitHub Pages: `index.html` + `404.html`).
